@@ -62,3 +62,5 @@ timestamp,property_id,property_name,status,raw_text,months_free,up_to,scope,look
 2026-12-18T18:55:47.920Z,atelier,Atelier,ended,,,false,,,,,https://rent.brookfieldproperties.com/property/atelier/
 2026-12-18T18:55:47.920Z,eighth-and-grand,Eighth & Grand,ended,,,false,,,,,https://rent.brookfieldproperties.com/property/eighth-and-grand/
 2026-12-18T18:55:47.920Z,beaudry,Beaudry,ended,,,false,,,,,https://rent.brookfieldproperties.com/property/beaudry/
+2026-12-25T03:13:35.155Z,atelier,Atelier,active,"1.5 Months Free Base Rent!* Apply by 1/15/27, 12-18-month lease term. *Restrictions apply. Contact leasing team for details.",1.5,false,,,,12,https://rent.brookfieldproperties.com/property/atelier/
+2026-12-25T03:13:35.155Z,beaudry,Beaudry,active,"Up to 2 Months Free Base Rent!* Apply by 1/15/27, 12-16-month lease. *Restrictions apply. Contact leasing team for details.",2,true,,,,,https://rent.brookfieldproperties.com/property/beaudry/
